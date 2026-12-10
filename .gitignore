@@ -1,0 +1,5 @@
+dist/
+preview-*.png
+worker.js
+site.manifest.json
+.gh-token.txt
