@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var WA_NUMBER = "919876543210"; // change to the real shop number
+  var WA_NUMBER = "917718931910"; // sales and service
 
   var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab[data-tab]"));
   var panels = Array.prototype.slice.call(document.querySelectorAll(".panel"));
@@ -123,7 +123,7 @@
   document.querySelectorAll("[data-ask]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var model = btn.dataset.ask;
-      var msg = "Hello Konkan Computers, I want a price for " + model + ".";
+      var msg = "Hello Konkan Computers, I am interested in " + model + ". Please share the price and payment options.";
       window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
     });
   });

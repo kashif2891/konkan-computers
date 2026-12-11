@@ -118,6 +118,41 @@ main,.site-header,.topbar,.site-footer{position:relative;z-index:1}
 /* linked cards */
 a.card{display:block;color:inherit}
 
+/* contact, about and FAQ text */
+.tb-label{color:var(--orange-2);font-weight:700;margin-right:4px}
+.hero-call{margin-top:16px;font-size:.86rem;color:var(--muted)}
+.hero-call a,.web-link,.footer-contact a{color:var(--orange-2);font-weight:600}
+.hero-call a:hover,.web-link:hover,.footer-contact a:hover{text-decoration:underline}
+
+.about-block{margin:44px 0 38px;padding:28px 30px;border-radius:18px}
+.about-block .section-title{margin-bottom:10px}
+.about-lead{font-size:1.02rem;color:#e8eef7;max-width:78ch;margin-bottom:12px}
+.about-block p{font-size:.94rem;line-height:1.7;color:var(--muted);max-width:82ch}
+
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+.stat-card{padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
+.stat-card strong{display:block;font-family:"Manrope",sans-serif;font-size:1.5rem;color:#fff;margin-bottom:4px}
+.stat-card span{font-size:.78rem;color:var(--muted);line-height:1.45;display:block}
+
+.faq{display:grid;gap:10px;margin-bottom:40px}
+.faq details{border-radius:14px;padding:16px 20px;cursor:pointer}
+.faq summary{font-family:"Manrope",sans-serif;font-weight:700;font-size:.95rem;color:#fff;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--orange);font-size:1.2rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:10px;font-size:.9rem;line-height:1.65;color:var(--muted);max-width:80ch}
+
+.cta-band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:26px 30px;border-radius:18px;margin-bottom:20px;background:linear-gradient(120deg,rgba(255,122,26,.16),rgba(255,255,255,.05));border:1px solid rgba(255,122,26,.3)}
+.cta-band h2{font-family:"Manrope",sans-serif;font-size:1.35rem;color:#fff;margin-bottom:6px}
+.cta-band p{font-size:.9rem;color:var(--muted);max-width:52ch}
+.cta-actions{display:flex;gap:10px;flex-wrap:wrap}
+.footer-contact{margin-top:10px;font-size:.8rem;line-height:1.7}
+
+@media (max-width:820px){
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .about-block{padding:22px}
+}
+
 /* hosting sub sections */
 .sub-bar{margin-bottom:26px;border-radius:14px;flex-wrap:wrap}
 .sub-panel{display:none}
